@@ -26,7 +26,7 @@ public class CommandTest {
 
 	@Test
 	public void testOCommandExecute() {
-		client.placeX(0, 0); // X goes first
+		client.placeX(0, 0);
 		Command c = new oCommand(client, 2, 1);
 		c.execute();
 		assertTrue(client.isSpaceO(2, 1));
@@ -48,7 +48,7 @@ public class CommandTest {
 
 	@Test
 	public void testXCommandDoesNothingOnTakenSpace() {
-		client.setO(1, 1); // put an O there directly
+		client.setO(1, 1);
 		manager.executeCommand(new xCommand(client, 1, 1));
 		assertTrue(client.isSpaceO(1, 1));
 		assertFalse(client.isSpaceX(1, 1));

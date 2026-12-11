@@ -6,7 +6,6 @@ import static org.junit.Assert.assertTrue;
 import org.junit.Before;
 import org.junit.Test;
 
-// Unit tests for the game logic in TicTacToeClient (GUI is skipped)
 public class TicTacToeClientTest {
 
 	private TicTacToeClient client;
@@ -53,14 +52,14 @@ public class TicTacToeClientTest {
 	@Test
 	public void testCannotPlaceOnTakenSpace() {
 		client.placeX(1, 1);
-		client.placeO(1, 1); // space already has X
+		client.placeO(1, 1);
 		assertTrue(client.isSpaceX(1, 1));
-		assertTrue(client.isPlayerOTurn()); // still O's turn
+		assertTrue(client.isPlayerOTurn());
 	}
 
 	@Test
 	public void testCannotPlaceWhenNotYourTurn() {
-		client.placeO(0, 0); // it is X's turn, so nothing should happen
+		client.placeO(0, 0);
 		assertTrue(client.isSpaceEmpty(0, 0));
 		assertTrue(client.isPlayerXTurn());
 	}

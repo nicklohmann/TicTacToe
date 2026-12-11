@@ -13,7 +13,6 @@ public class xCommand implements Command{
 	}
 	
 	public void execute() {
-		//Implement this method
 		// only place the X if it is X's turn and the space is empty
 		if (client.isPlayerXTurn() && client.isSpaceEmpty(row, col)) {
 			client.setX(row, col);
